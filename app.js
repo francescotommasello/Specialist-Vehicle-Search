@@ -71,9 +71,58 @@ function searchAndResults(car) {
     carsFound = carsFound.filter(function (item) {
         return item.mileage >= minMileage && item.mileage <= maxMileage
     })
-    console.log(chocolatesFound)
+    console.log(carsFound)
 
+    var grid = document.getElementById('grid');
+
+    function renderCars() {
+
+    grid.innerHTML = " ";
+
+    carsFound.forEach(function(car){
+
+        var card = document.createElement("div");
+        card.className = "card";
+        
+        var makeEl = document.createElement('h1');     
+        makeEl.textContent = car.make;                 
+
+        var modelEl = document.createElement('h2');     
+        modelEl.textContent = car.model;              
+
+        var transmissionEl = document.createElement('p');
+        transmissionEl.textContent = "Transmission = " + car.transmission;
+
+        var fuelTypeEl = document.createElement('p');
+        fuelTypeEl.textContent = "Fuel Type = " + car.fuelType;
+
+        var yearEl = document.createElement('p');
+        yearEl.textContent = "Year = " + car.year;
+
+        var mileageEl = document.createElement('p');
+        mileageEl.textContent = "Mileage = " + car.mileage;
+
+        var priceEl = document.createElement('p');
+        priceEl.textContent = "Price = " + car.price;
+
+        var taxEl = document.createElement('p');
+        taxEl.textContent = "Tax = " + car.tax;
+
+        var engineSizeEl = document.createElement('p');
+        engineSizeEl.textContent = "Engine size = " + car.engineSize;
+
+        var mpgEl = document.createElement('p');
+        mpgEl.textContent = "Miles per Gallon = " + car.mpg;
+        
+        card.append(makeEl, modelEl, transmissionEl, fuelTypeEl, engineSizeEl, mpgEl, mileageEl, yearEl, priceEl, taxEl)
+        grid.appendChild(card)
+
+    })    
 }
+renderCars()
+}
+
+
 
 function start() {
  
