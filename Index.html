@@ -6,7 +6,64 @@
     <title>Car Search</title>
 </head>
 <body>
-    
+    <header>
+        <h1>Car Search</h1>
+        <h2>We help you find your dream car</h2>
+    </header>
+    <main>
+        <form id="searchForm">
+            <label for="makeSelect">Select Make</label>
+            <select id="makeSelect">
+                <option value=""> Any</option>
+            </select>
+            <label for="modelSelect">Select Model</label>
+            <select id="modelSelect">
+                <option value=""> Any</option>
+            </select>
+            <label for="transmissionSelect">Select transmission</label>
+            <select id="transmissionSelect">
+                <option value=""> Any</option>
+            </select>
+            <label for="fuelTypeSelect">Select Fuel Type</label>
+            <select id="fuelTypeSelect">
+                <option value=""> Any</option>
+            </select>
+            <fieldset>
+                <legend>Price</legend>
+                <div>
+                    <label for="minPrice">Minimum Price</label>
+                    <input type="number" id="minPrice" step="0.01">
+                </div>
+                <div>
+                    <label for="maxPrice">Maximum Price</label>
+                    <input type="number" id="maxPrice" step="0.01">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Year</legend>
+                <div>
+                    <label for="minYear">Minimum Year</label>
+                    <input type="number" id="minYear" step="1">
+                </div>
+                <div>
+                    <label for="maxYear">Maximum Year</label>
+                    <input type="number" id="maxYear" step="1">
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Mileage</legend>
+                <div>
+                    <label for="minMileage">Minimum Mileage</label>
+                    <input type="number" id="minMileage" step="1">
+                </div>
+                <div>
+                    <label for="maxMileage">Maximum Mileage</label>
+                    <input type="number" id="maxMileage" step="1">
+                </div>
+            </fieldset>
+
+        </form>
+    </main>
     <script src="app.js"></script>
 </body>
 </html>
