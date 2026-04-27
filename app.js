@@ -124,17 +124,17 @@ renderCars()
 
 /* code to only print 50 results at a time (not working) 
 
-function splitArray(array, size) {
-    const split_arr = [];
+function splitCars(array, size) {
+    const split_cars = [];
     let index = 0;
     while (index < array.length) {
-        split_arr.push(array.slice(index, size + index));
+        split_cars.push(array.slice(index, size + index));
         index += size;
     }
-    return split_arr;
+    return split_cars;
 }
 
-splitArray(carsFound,50)
+splitCars(carsFound,50)
 */
 
 function start() {
